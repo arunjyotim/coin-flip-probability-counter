@@ -1,67 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">  
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>coin flip probability counter</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="app">
-<header class="header">  
+<header class="header">
 <h1>coin flip probability counter</h1>
 <p>explore law of large numbers through simulated coin tosses</p>
 </header>
 <section class="panel controls">
 <div class="button-group">
 <button id="flip-one" class="btn">flip once</button>
-<button id="flip-ten" class="btn">flip ten times</button>  
+<button id="flip-ten" class="btn">flip ten times</button>
 <button id="flip-hundred" class="btn">flip hundred times</button>
 <button id="flip-thousand" class="btn">flip thousand times</button>
 </div>
 <div class="button-group">
 <button id="reset" class="btn secondary">reset data</button>
 </div>
-</section>  
+</section>
 <section class="panel stats">
 <div class="stat-card">
 <span class="stat-label">total flips</span>
 <span id="total-count" class="stat-value font-mono">0</span>
 </div>
 <div class="stat-card">
-<span class="stat-label">heads count</span>  
+<span class="stat-label">heads count</span>
 <span id="heads-count" class="stat-value font-mono">0</span>
 </div>
 <div class="stat-card">
 <span class="stat-label">tails count</span>
 <span id="tails-count" class="stat-value font-mono">0</span>
 </div>
-<div class="stat-card">  
+<div class="stat-card">
 <span class="stat-label">heads percentage</span>
 <span id="heads-pct" class="stat-value font-mono">0.00%</span>
 </div>
 </div>
 </section>
 <section class="panel visualization">
-<h2>probability convergence</h2>  
+<h2>probability convergence</h2>
 <div class="bar-container">
 <div id="bar-heads" class="bar heads" style="width: 50%">
 <span id="bar-heads-text">heads 50%</span>
 </div>
 <div id="bar-tails" class="bar tails" style="width: 50%">
 <span id="bar-tails-text">tails 50%</span>
-</div>  
+</div>
 </div>
 </section>
 <section class="panel history-panel">
 <h2>recent outcomes</h2>
 <div id="history-list" class="history-list font-mono">
 <span class="muted">no flips recorded yet</span>
-</div>  
+</div>
 </section>
 </main>
 <script src="script.js"></script>
 </body>
 </html>
-
-
